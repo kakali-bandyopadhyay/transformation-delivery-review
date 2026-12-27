@@ -1,0 +1,99 @@
+page,label,printed,cell
+1,Division H1 actual,39.22,BUDGET!E22
+1,Division H1 budget,39.15,BUDGET!D22
+1,Division variance %,+0.2,BUDGET!G22
+1,Compute variance %,+17.0,BUDGET!G9
+1,Financing annualised,86.9,TREASURY!B7
+1,Financing budget,80.0,TREASURY!B8
+1,Max margin usage %,100.0,TREASURY!D18
+1,Vacancy rate %,7.8,HEADCOUNT!E6
+2,People H1 budget,9.00,BUDGET!D3
+2,People H1 actual,8.73,BUDGET!E3
+2,People variance %,-3.0,BUDGET!G3
+2,Market data H1 budget,3.00,BUDGET!D4
+2,Market data H1 actual,3.18,BUDGET!E4
+2,Market data variance %,+6.0,BUDGET!G4
+2,Technology and connectivity H1 budget,2.00,BUDGET!D5
+2,Technology and connectivity H1 actual,2.04,BUDGET!E5
+2,Technology and connectivity variance %,+2.0,BUDGET!G5
+2,Vendor services H1 budget,1.25,BUDGET!D6
+2,Vendor services H1 actual,1.18,BUDGET!E6
+2,Vendor services variance %,-6.0,BUDGET!G6
+2,Travel and other H1 budget,0.30,BUDGET!D7
+2,Travel and other H1 actual,0.26,BUDGET!E7
+2,Travel and other variance %,-12.0,BUDGET!G7
+2,People H1 budget,12.00,BUDGET!D8
+2,People H1 actual,11.40,BUDGET!E8
+2,People variance %,-5.0,BUDGET!G8
+2,Compute and cloud H1 budget,4.50,BUDGET!D9
+2,Compute and cloud H1 actual,5.26,BUDGET!E9
+2,Compute and cloud variance %,+17.0,BUDGET!G9
+2,Research data H1 budget,2.50,BUDGET!D10
+2,Research data H1 actual,2.60,BUDGET!E10
+2,Research data variance %,+4.0,BUDGET!G10
+2,Vendor services H1 budget,0.75,BUDGET!D11
+2,Vendor services H1 actual,0.75,BUDGET!E11
+2,Vendor services variance %,+0.0,BUDGET!G11
+2,Travel and other H1 budget,0.25,BUDGET!D12
+2,Travel and other H1 actual,0.23,BUDGET!E12
+2,Travel and other variance %,-10.0,BUDGET!G12
+2,People H1 budget,2.50,BUDGET!D13
+2,People H1 actual,2.50,BUDGET!E13
+2,People variance %,+0.0,BUDGET!G13
+2,Systems H1 budget,0.60,BUDGET!D14
+2,Systems H1 actual,0.62,BUDGET!E14
+2,Systems variance %,+3.0,BUDGET!G14
+2,Vendor services H1 budget,0.40,BUDGET!D15
+2,Vendor services H1 actual,0.38,BUDGET!E15
+2,Vendor services variance %,-4.0,BUDGET!G15
+2,Travel and other H1 budget,0.10,BUDGET!D16
+2,Travel and other H1 actual,0.09,BUDGET!E16
+2,Travel and other variance %,-15.0,BUDGET!G16
+3,Global Trading vacancy %,6.7,HEADCOUNT!E3
+3,Algo Research vacancy %,9.3,HEADCOUNT!E4
+3,Funds Treasury vacancy %,5.6,HEADCOUNT!E5
+3,Market data vendor A run-rate vs contract %,+8.3,VENDORS!G4
+3,Market data vendor A days to renewal,91,VENDORS!J4
+3,Connectivity vendor B run-rate vs contract %,+3.3,VENDORS!G5
+3,Connectivity vendor B days to renewal,274,VENDORS!J5
+3,Consultancy C run-rate vs contract %,-20.0,VENDORS!G6
+3,Consultancy C days to renewal,-1,VENDORS!J6
+3,Cloud provider D run-rate vs contract %,+28.3,VENDORS!G7
+3,Cloud provider D days to renewal,61,VENDORS!J7
+3,Alt-data vendor E run-rate vs contract %,+8.3,VENDORS!G8
+3,Alt-data vendor E days to renewal,183,VENDORS!J8
+3,Research tooling F run-rate vs contract %,+0.0,VENDORS!G9
+3,Research tooling F days to renewal,214,VENDORS!J9
+3,Treasury system G run-rate vs contract %,+2.9,VENDORS!G10
+3,Treasury system G days to renewal,30,VENDORS!J10
+3,Collateral platform H run-rate vs contract %,+0.0,VENDORS!G11
+3,Collateral platform H days to renewal,365,VENDORS!J11
+3,Critical renewals in window,2,VENDORS!B13
+4,Financing cost 90d,17.35,TREASURY!B4
+4,Margin funding 90d,4.37,TREASURY!B5
+4,Treasury total 90d,21.71,TREASURY!B6
+4,Annualised,86.9,TREASURY!B7
+4,Run-rate vs budget %,+8.6,TREASURY!B9
+4,Rate shock %,+5.8,TREASURY!B11
+4,PB_A usage %,67.9,TREASURY!D14
+4,PB_B usage %,100.0,TREASURY!D15
+4,PB_C usage %,62.6,TREASURY!D16
+4,PB_D usage %,91.9,TREASURY!D17
+5,Division cost variance vs H1 budget (%),0.2,CONTROLS!B3
+5,Division cost variance vs H1 budget (%) RAG,Green,CONTROLS!E3
+5,Compute and cloud variance vs H1 budget (%),17.0,CONTROLS!B4
+5,Compute and cloud variance vs H1 budget (%) RAG,Red,CONTROLS!E4
+5,Vacancy rate vs approved headcount (%),7.8,CONTROLS!B5
+5,Vacancy rate vs approved headcount (%) RAG,Green,CONTROLS!E5
+5,Critical vendor renewals in next 90 days (count),2,CONTROLS!B6
+5,Critical vendor renewals in next 90 days (count) RAG,Amber,CONTROLS!E6
+5,Roles with a single holder (count),4,CONTROLS!B7
+5,Roles with a single holder (count) RAG,Amber,CONTROLS!E7
+5,Financing run-rate vs budget (%),8.6,CONTROLS!B8
+5,Financing run-rate vs budget (%) RAG,Amber,CONTROLS!E8
+5,"Highest counterparty margin usage (PB_B, %)",100.0,CONTROLS!B9
+5,"Highest counterparty margin usage (PB_B, %) RAG",Red,CONTROLS!E9
+5,Overdue control attestations (count),2,CONTROLS!B10
+5,Overdue control attestations (count) RAG,Amber,CONTROLS!E10
+5,Incidents with P&L impact (count),1,CONTROLS!B11
+5,Incidents with P&L impact (count) RAG,Amber,CONTROLS!E11

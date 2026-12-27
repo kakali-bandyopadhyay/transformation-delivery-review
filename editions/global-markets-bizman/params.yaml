@@ -1,0 +1,62 @@
+# Global Markets business-management edition - inputs.
+# Simulated data - not observed results. The firm and division are generic and unnamed.
+# Every entry carries a basis. Currency USD; amounts in USD m unless stated.
+scenario:
+  name: "Global Markets division - H1 FY2027 business review (simulated)"
+  period: "H1 FY2027 (Jan-Jun 2027), in-scenario actual (simulated)"
+  basis: "scenario assumption"
+
+# Annual budget by team and cost line (USD m) and H1 actual as a factor of H1 budget.
+# h1_factor: 1.00 = on budget; >1 overspend. basis gives the scenario story.
+budget:
+  - {team: "Global Trading", line: "People", annual: 18.0, h1_factor: 0.97, basis: "scenario: 4 vacancies held open in Q1"}
+  - {team: "Global Trading", line: "Market data", annual: 6.0, h1_factor: 1.06, basis: "scenario: new venue feeds added in Q2"}
+  - {team: "Global Trading", line: "Technology and connectivity", annual: 4.0, h1_factor: 1.02, basis: "scenario assumption"}
+  - {team: "Global Trading", line: "Vendor services", annual: 2.5, h1_factor: 0.94, basis: "scenario: consultancy SOW ended early"}
+  - {team: "Global Trading", line: "Travel and other", annual: 0.6, h1_factor: 0.88, basis: "scenario assumption"}
+  - {team: "Algo Research", line: "People", annual: 24.0, h1_factor: 0.95, basis: "scenario: 9 open requisitions"}
+  - {team: "Algo Research", line: "Compute and cloud", annual: 9.0, h1_factor: 1.17, basis: "scenario: large backtest programme in Q2"}
+  - {team: "Algo Research", line: "Research data", annual: 5.0, h1_factor: 1.04, basis: "scenario: two new alternative datasets trialled"}
+  - {team: "Algo Research", line: "Vendor services", annual: 1.5, h1_factor: 1.00, basis: "scenario assumption"}
+  - {team: "Algo Research", line: "Travel and other", annual: 0.5, h1_factor: 0.90, basis: "scenario assumption"}
+  - {team: "Funds Treasury", line: "People", annual: 5.0, h1_factor: 1.00, basis: "scenario assumption"}
+  - {team: "Funds Treasury", line: "Systems", annual: 1.2, h1_factor: 1.03, basis: "scenario assumption"}
+  - {team: "Funds Treasury", line: "Vendor services", annual: 0.8, h1_factor: 0.96, basis: "scenario assumption"}
+  - {team: "Funds Treasury", line: "Travel and other", annual: 0.2, h1_factor: 0.85, basis: "scenario assumption"}
+
+headcount:
+  - {team: "Global Trading", approved: 60, actual: 56, open_reqs: 5, leavers_ytd: 2, single_holder_roles: 1, basis: "scenario assumption"}
+  - {team: "Algo Research", approved: 75, actual: 68, open_reqs: 9, leavers_ytd: 3, single_holder_roles: 2, basis: "scenario assumption"}
+  - {team: "Funds Treasury", approved: 18, actual: 17, open_reqs: 1, leavers_ytd: 0, single_holder_roles: 1, basis: "scenario assumption"}
+
+# Vendors (generic names). contract = annual contract value, h1_spend = H1 actual (USD m).
+vendors:
+  - {vendor: "Market data vendor A", team: "Global Trading", category: "Market data", contract: 3.6, h1_spend: 1.95, renewal: "2027-09-30", critical: true, basis: "scenario assumption"}
+  - {vendor: "Connectivity vendor B", team: "Global Trading", category: "Connectivity", contract: 1.8, h1_spend: 0.93, renewal: "2028-03-31", critical: true, basis: "scenario assumption"}
+  - {vendor: "Consultancy C", team: "Global Trading", category: "Services", contract: 1.2, h1_spend: 0.48, renewal: "2027-06-30", critical: false, basis: "scenario: SOW ended early"}
+  - {vendor: "Cloud provider D", team: "Algo Research", category: "Compute", contract: 6.0, h1_spend: 3.85, renewal: "2027-08-31", critical: true, basis: "scenario: backtest burst in Q2"}
+  - {vendor: "Alt-data vendor E", team: "Algo Research", category: "Research data", contract: 2.4, h1_spend: 1.30, renewal: "2027-12-31", critical: false, basis: "scenario assumption"}
+  - {vendor: "Research tooling F", team: "Algo Research", category: "Software", contract: 0.9, h1_spend: 0.45, renewal: "2028-01-31", critical: false, basis: "scenario assumption"}
+  - {vendor: "Treasury system G", team: "Funds Treasury", category: "Software", contract: 0.7, h1_spend: 0.36, renewal: "2027-07-31", critical: true, basis: "scenario assumption"}
+  - {vendor: "Collateral platform H", team: "Funds Treasury", category: "Software", contract: 0.4, h1_spend: 0.20, renewal: "2028-06-30", critical: false, basis: "scenario assumption"}
+
+review_date: "2027-07-01"
+renewal_window_days: 90
+
+treasury:
+  financing_budget_annual: 80.0   # USD m, financing + margin funding budget
+  basis: "scenario assumption; actuals come from margin-and-financing-lab run_42 (inputs/*.csv), 90-day horizon annualised x4"
+  margin_usage_amber_pct: 85
+  margin_usage_red_pct: 100
+
+controls:
+  overdue_attestations: {value: 2, amber: 1, red: 4, basis: "scenario assumption"}
+  incidents_pnl_impact: {value: 1, amber: 1, red: 3, basis: "scenario assumption"}
+
+thresholds:   # RAG thresholds, illustrative
+  division_variance_pct: {amber: 3.0, red: 7.0}
+  compute_variance_pct: {amber: 5.0, red: 10.0}
+  vacancy_rate_pct: {amber: 8.0, red: 12.0}
+  critical_renewals_90d: {amber: 1, red: 3}
+  single_holder_roles: {amber: 2, red: 5}
+  financing_runrate_vs_budget_pct: {amber: 5.0, red: 10.0}
